@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Demo.Core.Domain\Demo.Core.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="ForceOne.Core.Application">
+      <HintPath>..\..\..\..\Core\net10\src\Application\bin\Debug\net10.0\RDM.Core.Application.dll</HintPath>
+    </Reference>
+    <Reference Include="RDM.Core.Domain">
+      <HintPath>..\..\..\..\Core\net10\src\Domain\bin\Debug\net10.0\RDM.Core.Domain.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.2" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

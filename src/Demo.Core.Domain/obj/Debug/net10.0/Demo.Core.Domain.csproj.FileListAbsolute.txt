@@ -1,0 +1,15 @@
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\bin\Debug\net10.0\Demo.Core.Domain.deps.json
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\bin\Debug\net10.0\Demo.Core.Domain.dll
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\bin\Debug\net10.0\Demo.Core.Domain.pdb
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\bin\Debug\net10.0\RDM.Core.Domain.dll
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\bin\Debug\net10.0\RDM.Core.Domain.pdb
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\Demo.Core.Domain.csproj.AssemblyReference.cache
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\Demo.Core.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\Demo.Core.Domain.AssemblyInfoInputs.cache
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\Demo.Core.Domain.AssemblyInfo.cs
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\Demo.Core.Domain.csproj.CoreCompileInputs.cache
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\Demo.Cor.A6B127BB.Up2Date
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\Demo.Core.Domain.dll
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\refint\Demo.Core.Domain.dll
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\Demo.Core.Domain.pdb
+C:\Desenvolvimento\Demo\Demo.Core\src\Demo.Core.Domain\obj\Debug\net10.0\ref\Demo.Core.Domain.dll
